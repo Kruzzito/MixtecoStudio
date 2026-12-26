@@ -1,0 +1,22 @@
+/* ==========================================================================
+   Estilos principales: notFound.css
+   ========================================================================== */
+
+:root {
+    --primary-color: #4f46e5;
+    --background-color: #ffffff;
+    --text-color: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.5;
+}

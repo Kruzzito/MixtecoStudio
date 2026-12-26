@@ -1,0 +1,6 @@
+{
+    "name": "authors",
+    "version": "1.0.0",
+    "description": "Archivo de configuración authors.json",
+    "private": true
+}
